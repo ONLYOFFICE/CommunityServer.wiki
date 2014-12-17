@@ -26,13 +26,13 @@ Free open source alternative to Microsoft Office™: online document editors, fi
 
 # Project Information
 
-Official website: http://www.onlyoffice.com
+[Official website](http://www.onlyoffice.com)
 
-Code repository: https://github.com/ONLYOFFICE/ONLYOFFICE-Collaborative-Suite
+[Code repository](https://github.com/ONLYOFFICE/ONLYOFFICE-Collaborative-Suite)
 
-License: GNU Affero GPL 3: http://www.gnu.org/licenses/agpl.html
+[License: GNU Affero GPL 3](http://www.gnu.org/licenses/agpl.html)
 
-SaaS version: http://www.onlyoffice.com/highlights.aspx
+[SaaS version](http://www.onlyoffice.com/highlights.aspx)
 
 # Documentation
 You can compile ONLYOFFICE Collaborative Suite and install it to your local server yourself or use our installer to skip compilation stage and install it for you. The following documentation is available to the community depending on the way you choose:
