@@ -1,3 +1,15 @@
+System requirements
+* CPU dual core 2 GHz or better
+* RAM 2 GB or more
+* HDD at least 2 GB of free space
+* Additional requirements at least 4 GB of swap
+
+
+Additional requirements
+* Mono: version 4.2 or later
+* MySQL: version 5.7 or later
+* Node.js: version 8.12.0
+* NGINX
 
 1. apt install dirmngr gnupg apt-transport-https ca-certificates curl openjdk-11-jdk nginx
 
