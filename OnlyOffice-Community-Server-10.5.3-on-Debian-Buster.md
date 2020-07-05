@@ -1,5 +1,5 @@
 
-1. apt install dirmngr gnupg apt-transport-https ca-certificates curl openjdk-11-jdk
+1. apt install dirmngr gnupg apt-transport-https ca-certificates curl openjdk-11-jdk nginx
 
 2. Install MySQL see https://linuxize.com/post/how-to-install-mysql-on-debian-10/<br>
 3. Install Mono see https://linuxize.com/post/how-to-install-mono-on-debian-10/
