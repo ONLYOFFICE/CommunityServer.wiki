@@ -2,7 +2,7 @@ https://helpcenter.onlyoffice.com/server/linux/community/linux-installation.aspx
 
 System requirements
 * CPU dual core 2 GHz or better
-* RAM 2 GB or more
+* RAM 3 GB or more
 * HDD at least 2 GB of free space
 * Additional requirements at least 4 GB of swap
 
